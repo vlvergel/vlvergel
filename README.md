@@ -70,14 +70,16 @@
   <img src="https://img.shields.io/badge/PROYECTOS%20DESTACADOS-121212?style=for-the-badge&logo=github&logoColor=white" />
   <br/><br/>
   <a href="https://github.com/vlvergel/shopin-store">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=shopin-store&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="shopin-store" width="420" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=shopin-store&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="shopin-store" width="48%" />
+  </a>
+  <a href="https://github.com/vlvergel/TradicionFront">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=TradicionFront&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="TradicionFront" width="48%" />
+  </a>
+  <a href="https://github.com/vlvergel/FrontIceCreams">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=FrontIceCreams&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="FrontIceCreams" width="48%" />
   </a>
 </div>
 
 <br/>
 
 <img width="100%" src="assets/naruto.svg" alt="Naruto pixel art lanzando un shuriken" />
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4a4a4a,100:0f0f0f&height=100&section=footer&text=&fontSize=0&fontColor=ffffff&desc=&stroke=00000000" alt="Gradient footer" />
