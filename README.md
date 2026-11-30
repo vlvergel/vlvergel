@@ -70,24 +70,13 @@
   <img src="https://img.shields.io/badge/PROYECTOS%20DESTACADOS-121212?style=for-the-badge&logo=github&logoColor=white" />
   <br/><br/>
   <a href="https://github.com/vlvergel/shopin-store">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=shopin-store&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="shopin-store" width="48%" />
-  </a>
-  <a href="https://github.com/vlvergel/DiscoverBirdly-Api-Gateway">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=DiscoverBirdly-Api-Gateway&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="DiscoverBirdly-Api-Gateway" width="48%" />
-  </a>
-  <a href="https://github.com/vlvergel/EcommerceApp-Microservices">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=EcommerceApp-Microservices&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="EcommerceApp-Microservices" width="48%" />
-  </a>
-  <a href="https://github.com/vlvergel/portfolio-dev">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=portfolio-dev&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="portfolio-dev" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vlvergel&repo=shopin-store&theme=dark&bg_color=121212&border_color=2c2c2c&title_color=ff00ff&icon_color=ff00ff" alt="shopin-store" width="420" />
   </a>
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vlvergel/vlvergel/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
-</div>
+<img width="100%" src="assets/naruto.svg" alt="Naruto pixel art lanzando un shuriken" />
 
 <br/>
 
